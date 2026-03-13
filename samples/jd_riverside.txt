@@ -1,0 +1,21 @@
+Position Overview
+Riverside Research’s Applied Mathematics and Physics Solutions group is seeking a Scientific Programmer/Software Engineer to support development of high-performance large scale scientific simulation codes.
+
+Responsibilities
+Supports all aspects of the software development lifecycle including requirements, design, development, testing and debugging.
+
+Required Qualifications
+Bachelor's with 5+ years of experience, or Master's with 3+ years of experience, or PhD with 0+ years of experience.
+Applied programming experience with low-level languages like C, C++ and/or Fortran.
+Applied software development on and for Linux or other Unix-like systems.
+Applied experience coding with Python, Unix shell scripting and similar languages.
+Experienced with version control software applications.
+
+Desired Qualifications
+Experience with the full software development lifecycle (SDLC).
+Experience with parallel programming on high-performance computers (MPI and/or OpenMP).
+Experience developing cross-platform (Windows and Linux) software.
+Familiarity with linear algebra and numerical algorithms.
+
+Global Comp
+$180,000 - $220,000 typical compensation range.

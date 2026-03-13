@@ -1,0 +1,30 @@
+Sample 15:
+Software Engineer (SWE)
+Clearance Level: Active Full Scope Poly required
+Location: Fort Mead, MD
+
+Responsibilities include developing, maintaining, and enhancing complex and diverse software systems:
+• processing-intensive analytics
+• novel algorithm development
+• manipulation of extremely large data sets
+• real-time systems and business management information systems
+• reviews and tests software components
+• resolves software problem reports
+• utilizes development and design methodologies appropriate to environment
+• provides input to system design including hardware/software tradeoffs and COTS/GOTS usage
+
+Capabilities
+• Analyze user requirements to derive software design and performance requirements
+• Debug existing software and correct defects
+• Recommend improvements for documentation and development process standards
+• Design and code new software or modify existing software
+• Integrate existing software into new/modified systems
+• Develop simple data queries for existing/proposed databases
+
+Qualifications
+• Bachelor’s degree in Computer Science or related discipline
+• Four (4) years of SWE experience may be substituted for degree
+
+Benefits include 401k, health coverage, HSA, pet insurance, FSA, PTO, professional development reimbursement, referral bonuses, employee assistance program, and travel assistance.
+
+Equal Opportunity Employer.

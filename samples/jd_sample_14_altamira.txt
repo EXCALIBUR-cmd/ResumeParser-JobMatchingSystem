@@ -1,0 +1,14 @@
+Sample 14:
+Altamira Technologies has a long and successful history providing innovative solutions throughout the U.S. National Security community.
+
+Altamira is seeking a Software Engineer to help a NASIC customer engineer advanced data management, analysis, and visualization tools.
+
+Experience
+• Demonstrated experience/familiarity with Typescript, JavaScript, JSON, Linux Shell/BASH, Docker, YML, git
+• Familiarity with Kubernetes, ElasticSearch CRUD, Node.js Express
+• Nice to Haves: Docker Swarm, GitLab CI/CD, Python, Kibana, Prometheus, Grafana
+
+Requirements
+• Bachelor’s degree in Computer Science (or similar)
+• At least 2 years of professional experience in Software Engineering
+• Active TS/SCI Clearance

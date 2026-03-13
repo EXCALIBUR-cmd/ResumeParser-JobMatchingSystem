@@ -1,0 +1,15 @@
+Job Description
+Should have 7 years of strong hands-on experience with Core Java and Spring Boot.
+Should have 4 years of strong hands-on experience with Angular or React.
+Hands-on experience with relational databases: Microsoft SQL Server, DB2 or NoSQL.
+Strong hands-on experience working on Microservices, Kafka, REST API development.
+Hands-on experience with containerization technologies: Docker, Kubernetes.
+
+Good to have
+Python experience.
+AI/ML exposure is valuable.
+Experience in Cloud platforms Azure.
+Experience in DevOps pipeline CI/CD practice, any tools e.g. Jenkins, TeamCity.
+Core Banking or Financial/Wealth Management domain experience required.
+
+The base compensation range for this role is: 61087 - 104364.

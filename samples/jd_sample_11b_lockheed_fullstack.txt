@@ -1,0 +1,23 @@
+Sample 11 (Second Entry):
+Basic Qualifications
+• Experience designing and documenting microservice-based architectures
+• Deep understanding of open architecture, cloud computing design, and security principles
+• Demonstrated proficiency in software development using Java or C#
+• UI/UX Development
+• Ability to obtain TS/SCI Clearance
+
+Job Description
+This position is for a full-stack software engineer on a small integrated product team building a command and control solution.
+This position is contingent on program award in winter of 2026 with a tentative start date in March of 2026.
+
+Desired Skills
+• Experience integrating software components via machine-to-machine interfaces (e.g., RESTful APIs, ActiveMQ)
+• Experience with test automation and continuous integration and deployment
+• Demonstrated experience working in Agile teams leveraging Scrum, Kanban, or other methodologies
+• Experience with Cloud environments
+• Understanding/proficiency in application containerization (Docker, Kubernetes)
+• Strong background developing/debugging/testing of web applications and web services
+• Experience with Elastic Search, Kibana, Logstash (ELK stack)
+
+Other Important Information
+Onsite Full-time at a designated Lockheed Martin facility.

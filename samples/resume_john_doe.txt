@@ -1,0 +1,26 @@
+Name: John Doe
+Email: john.doe@example.com
+Phone: +1-555-0100
+
+Summary
+Backend-focused Software Engineer with 6 years of experience building distributed systems for banking and enterprise domains.
+
+Experience
+Senior Software Engineer, FinTech Corp
+Jan 2020 - Present
+- Built Java and Spring Boot microservices with Kafka and REST APIs.
+- Worked with Docker and Kubernetes for containerized deployments.
+- Designed data pipelines using MySQL and SQL Server.
+- Used Git and CI/CD tools including Jenkins.
+
+Software Engineer, AppWorks
+Jul 2017 - Dec 2019
+- Developed backend services in Java and Python.
+- Built React dashboards and integrated REST APIs.
+- Deployed workloads to Linux servers and Azure.
+
+Skills
+Java, Spring Boot, Python, React, Kafka, Docker, Kubernetes, REST API, MySQL,
+SQL Server, Linux, Git, Microservices, Azure, DevOps, CI/CD
+
+Current CTC: 18 LPA

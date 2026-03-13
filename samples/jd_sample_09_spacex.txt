@@ -1,0 +1,39 @@
+Sample 9:
+SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not.
+
+FULL STACK SOFTWARE ENGINEER (BUILD RELIABILITY)
+We are seeking a Full Stack Software Engineer to design, develop, and continuously improve software solutions ensuring our vehicles can be built and flown reliably.
+
+RESPONSIBILITIES:
+• Build highly reliable software solutions that may be used by users across SpaceX
+• Own all aspects of software engineering and product development
+• Act as a responsible engineer for various software products
+• Maintain highest standards of excellence
+• Deep dive into users’ problems and find efficient solutions
+• Provide strong technical leadership and continuous improvement
+
+BASIC QUALIFICATIONS:
+• Bachelor's degree in computer science, engineering, math, or scientific discipline; OR 2+ years of professional experience building software in lieu of a degree
+• Experience in full stack development
+
+PREFERRED SKILLS AND EXPERIENCE:
+• 5+ years of experience in web applications development
+• Experience as an architect
+• Expertise in C#, .NET, SQL, HTML, CSS, AngularJS, TypeScript
+• Expertise in Python, PostgreSQL
+• Deep understanding of object oriented programming and design principles
+• Deep understanding of testing, continuous integration, build, deployment & continuous monitoring
+• Experience scaling web applications and optimizing applications for performance
+• Solid understanding of UI/UX design
+• Experience developing software for manufacturing, production, or quality systems
+
+ADDITIONAL REQUIREMENTS:
+• Ability to work extended hours and weekends as needed
+• Must be willing to travel – up to 10%
+
+Pay Range:
+Software Engineer/Level I: $120,000.00 - $145,000.00/per year
+Software Engineer/Level II: $140,000.00 - $170,000.00/per year
+
+ITAR REQUIREMENTS apply.
+SpaceX is an Equal Opportunity Employer.

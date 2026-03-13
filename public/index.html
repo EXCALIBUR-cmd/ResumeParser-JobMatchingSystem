@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume Parser & Job Matcher</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <main class="container">
+    <header class="hero">
+      <p class="eyebrow">Rule-Based • No LLMs</p>
+      <h1>Resume Parsing & Job Matching</h1>
+      <p class="subtitle">Paste a resume and multiple job descriptions, then get structured extraction + match scores instantly.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Resume</h2>
+      <textarea id="resumeText" rows="12" placeholder="Paste resume text here..."></textarea>
+    </section>
+
+    <section class="panel jd-panel">
+      <div class="row between center">
+        <h2>Job Descriptions</h2>
+        <button id="addJdBtn" class="btn ghost" type="button">+ Add JD</button>
+      </div>
+      <div id="jdContainer" class="jd-container"></div>
+    </section>
+
+    <section class="actions">
+      <button id="runBtn" class="btn primary" type="button">Analyze Match</button>
+      <button id="loadSampleBtn" class="btn ghost" type="button">Load Sample Data</button>
+    </section>
+
+    <section id="status" class="status"></section>
+
+    <section id="results" class="results hidden">
+      <div class="panel">
+        <h2>Candidate Summary</h2>
+        <div id="candidateMeta" class="meta-grid"></div>
+        <div>
+          <h3>Resume Skills</h3>
+          <div id="resumeSkills" class="chips"></div>
+        </div>
+      </div>
+
+      <div id="jobsResult" class="jobs-grid"></div>
+
+      <div class="panel">
+        <div class="row between center">
+          <h2>Raw JSON Output</h2>
+          <button id="copyBtn" class="btn ghost" type="button">Copy JSON</button>
+        </div>
+        <pre id="jsonOutput" class="json"></pre>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="row between center">
+        <h2>Recent Analyses</h2>
+        <button id="refreshHistoryBtn" class="btn ghost" type="button">Refresh History</button>
+      </div>
+      <div id="historyMeta" class="history-meta"></div>
+      <div id="historyList" class="history-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

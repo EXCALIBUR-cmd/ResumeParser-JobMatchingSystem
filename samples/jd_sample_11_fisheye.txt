@@ -1,0 +1,24 @@
+Sample 11:
+FishEye Software has an immediate opening for a skilled C++ Software Engineer to support the Cooperative Engagement Capability (CEC) Program.
+This position requires an Active Secret Clearance and is 100% on-site in Maynard, MA.
+
+Key Responsibilities
+• Design, implement, and test C++ software for real-time and embedded defense systems.
+• Participate in design, code reviews, and verification.
+• Collaborate with cross-functional teams to define software requirements.
+• Troubleshoot, debug, and resolve complex technical challenges.
+
+Required Skills
+• Active Secret Clearance; US Citizenship required.
+• BS in Computer Science, Engineering, or related field
+• Minimum of 4 years of hands-on C++ software development experience
+• Proficiency in Linux-based environments
+• Familiarity with Agile, Scrum, and CI/CD practices
+• Experience with RTOS and embedded programming
+• Proficiency with Git, ClearCase, SVN, or similar version control systems
+
+Desired Skills
+• Radar domain knowledge and/or experience in defense/aerospace systems
+
+Salary Range
+$80,000 - $190,000 USD

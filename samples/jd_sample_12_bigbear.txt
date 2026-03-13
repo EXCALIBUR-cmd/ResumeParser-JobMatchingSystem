@@ -1,0 +1,26 @@
+Sample 12:
+Overview
+BigBear.ai is seeking a Software Engineer to design, develop, and deploy mission-critical tools and solutions.
+
+What You Will Do
+• Software Development: Write production-grade software for operational environments
+• Maintenance & Monitoring: Monitor software performance and implement updates
+• Platform Enhancement: Augment platform with new tools and technologies
+• Code Reviews: Perform thorough code reviews
+• Stakeholder Collaboration: Elicit requirements from stakeholders
+• Documentation: Write detailed documentation
+
+What You Need To Have
+• Clearance: Active TS/SCI w/ Polygraph
+• Education & Experience: Bachelor's degree and production-grade software development experience in C/C++, Python, and Java
+• Version Control: Familiarity with Git
+• UNIX/Linux Proficiency
+• Networked Systems: Experience in multi-node environments
+
+What We'd Like You To Have
+• Containerization: Docker or Kubernetes
+• Automation Tools: Ansible
+• Cloud Hosting: AWS
+• Continuous Integration: Jenkins
+
+BigBear.ai is a leading provider of AI-powered decision intelligence solutions and an Equal Opportunity employer.
