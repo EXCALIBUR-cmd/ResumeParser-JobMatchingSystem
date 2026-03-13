@@ -36,14 +36,16 @@ const SAMPLE_JDS = [
   { role: 'Software Engineer (SWE)', file: 'jd_sample_15_swe_poly.txt' }
 ];
 
-const isNodeServedUi = window.location.port === '3000';
-const apiCandidates = isNodeServedUi
-  ? ['/api/match']
-  : ['http://localhost:3000/api/match'];
+const isLiveServer = (window.location.hostname === '127.0.0.1' || window.location.hostname === 'localhost')
+  && window.location.port === '5500';
 
-const historyCandidates = isNodeServedUi
-  ? ['/api/history?limit=8']
-  : ['http://localhost:3000/api/history?limit=8'];
+const apiCandidates = isLiveServer
+  ? ['http://localhost:3000/api/match']
+  : ['/api/match'];
+
+const historyCandidates = isLiveServer
+  ? ['http://localhost:3000/api/history?limit=8']
+  : ['/api/history?limit=8'];
 
 const fetchTextWithFallback = async (paths) => {
   for (const path of paths) {
@@ -60,11 +62,11 @@ const fetchTextWithFallback = async (paths) => {
   throw new Error('Unable to load sample files.');
 };
 
-const buildSamplePaths = (fileName) => [
-  `/samples/${fileName}`,
-  `../samples/${fileName}`,
-  `http://localhost:3000/samples/${fileName}`
-];
+const buildSamplePaths = (fileName) => (
+  isLiveServer
+    ? [`http://localhost:3000/samples/${fileName}`]
+    : [`/samples/${fileName}`, `../samples/${fileName}`]
+);
 
 const pickRandomItems = (items, count) => {
   const shuffled = [...items].sort(() => Math.random() - 0.5);
